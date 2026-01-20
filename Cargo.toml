@@ -1,0 +1,9 @@
+[package]
+name = "abstract_phys"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rapier3d = "0.22.0"
+glam = "0.28"
+thiserror = "1.0"
